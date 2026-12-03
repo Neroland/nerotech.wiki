@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/privacy/>
+
 # Privacy
 
 NeroTech is built so that a server stores as little about players as possible, in line with the GDPR (EU)

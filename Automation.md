@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/automation/>
+
 # Automation & Handoff
 
 NeroTech's automation machines turn a manual production line into a self-running one — and, crucially,

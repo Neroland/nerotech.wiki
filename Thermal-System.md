@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/thermal-system/>
+
 # Thermal System
 
 Since 0.1.0-beta.1, heat is a **full thermal model**, not just a per-machine counter. Every machine

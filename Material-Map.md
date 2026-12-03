@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/material-map/>
+
 # Material Map
 
 Every material NeroTech 0.8.0 adds, where it comes from, what it makes and the tag other mods use to

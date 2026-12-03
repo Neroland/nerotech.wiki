@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/operating-charges/>
+
 # Operating Charges (optional)
 
 A server running **NeroEconomy** (0.3.0 or later) can make NeroTech's processing machines cost credits

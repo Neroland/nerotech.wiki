@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/tech-guide/>
+
 # Tech Guide
 
 The **Tech Guide** is NeroTech's in-game handbook — a guided tour from your first Machine Frame to

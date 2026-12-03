@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/planets/>
+
 # Planets (Nerospace Interop)
 
 NeroTech is planet-aware — **optionally**. With **Nerospace 1.0.0-beta.7 or newer** installed,

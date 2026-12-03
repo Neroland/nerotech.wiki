@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/>
+
 # NeroTech Wiki
 
 Player- and contributor-facing documentation for **NeroTech**, part of the **Neroland ecosystem**

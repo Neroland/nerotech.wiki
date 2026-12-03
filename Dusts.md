@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/dusts/>
+
 # Making Dust
 
 Dust is the backbone of NeroTech's material economy: it doubles (or triples) your ore, feeds the

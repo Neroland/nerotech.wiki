@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/link-module/>
+
 # Link Module
 
 NeroTech's module for the **NeroLink** companion app. It plugs into Neroland Core's link API under the id

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/machines/>
+
 # Machines
 
 This page starts with NeroTech's first, Tier-1 machines, then lists the 0.8.0 roster, the utility blocks

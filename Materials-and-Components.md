@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/materials-and-components/>
+
 # Materials & Components
 
 NeroTech's Tier-1 crafting components and processing intermediates. These are the

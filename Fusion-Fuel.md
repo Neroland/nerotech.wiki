@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/fusion-fuel/>
+
 # Fusion Fuel: the gas-fed tier
 
 0.8.0 gives the [Fusion Reactor](Fusion-Reactor.md) a fuel you pipe in instead of crafting cells, and a way to

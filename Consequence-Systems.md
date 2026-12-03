@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/consequence-systems/>
+
 # Consequence Systems — Heat & Pollution
 
 NeroTech couples throughput to two consequence axes so automation has trade-offs: **heat** (local, per

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/overclock-presets/>
+
 # Overclock Presets
 
 Since 0.1.0-beta.1, every generator and processing machine has a **preset selector** — a cycle

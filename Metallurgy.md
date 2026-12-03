@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/metallurgy/>
+
 # Metallurgy
 
 Four machines turn metals into the parts the rest of NeroTech is built from. All of them work on a server with

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/deposits-and-drilling/>
+
 # Deposits and Drilling
 
 Every chunk has a **virtual deposit**: an ore body deep under it that a Deep Core Drill can mine without

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/components/>
+
 # Components
 
 The component ladder sits above the tier-1 parts (Circuit Board, Machine Frame, Nero Coil), which stay as they

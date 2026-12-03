@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/chain-chemistry/>
+
 # Chemistry chain: acid, resin and gases
 
 Part of NeroTech's six offworld production chains. Every chain has two routes: **offworld**, with Nerospace resources taken by tag, and **standalone**, on a server with only Neroland Core and NeroTech, at roughly three to five times the energy or time. A recipe viewer shows the exact numbers.

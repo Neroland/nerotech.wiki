@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/power-generation/>
+
 # Power Generation
 
 The Nero Generator and the Solar Array get a factory started; they do not keep one running. This

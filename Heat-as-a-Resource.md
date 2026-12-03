@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/heat-as-a-resource/>
+
 # Heat as a Resource
 
 Before 0.8.0, heat was only a problem: machines throttle when hot and the Fusion Reactor can melt down (see

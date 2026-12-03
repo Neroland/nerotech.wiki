@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/particle-collider/>
+
 # Particle Accelerator
 
 The **Particle Accelerator** is NeroTech's endgame build and its **standalone** route to space-grade

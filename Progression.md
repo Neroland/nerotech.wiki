@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/progression/>
+
 # Standalone Progression
 
 NeroTech is fully playable with **only Neroland Core installed** — no Nerospace, no other tech mod.

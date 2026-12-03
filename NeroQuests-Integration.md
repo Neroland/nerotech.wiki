@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/neroquests-integration/>
+
 # NeroQuests Integration (optional)
 
 NeroTech ships a quest-book chapter for **NeroQuests** as plain data inside its own jar. With NeroQuests

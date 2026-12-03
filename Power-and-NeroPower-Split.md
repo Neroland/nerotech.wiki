@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/power-and-neropower-split/>
+
 # Power and NeroPower
 
 NeroTech is a complete power mod on its own. **NeroPower** is an optional **add-on** that builds on

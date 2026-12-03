@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/tools/>
+
 # Tools
 
 NeroTech's hand tools all run on **Core energy held on the item** (the bar under the icon). Every one

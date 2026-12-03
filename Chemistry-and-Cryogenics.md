@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/chemistry-and-cryogenics/>
+
 # Chemistry and Cryogenics
 
 Five blocks handle gases, liquids and the things you distil, spin or react out of them. Gases use the same

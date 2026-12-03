@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/companion-app/>
+
 # NeroLink Companion App
 
 NeroTech plugs into **NeroLink**, the Neroland companion-app bridge, through **Neroland Core's link API**.

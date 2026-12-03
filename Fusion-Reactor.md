@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/fusion-reactor/>
+
 # Fusion Reactor (Multiblock)
 
 Since 0.1.0-beta.1 the Fusion Reactor is a **scalable multiblock**: a hollow cube shell of Fusion

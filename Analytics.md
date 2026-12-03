@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/analytics/>
+
 # Analytics
 
 Since 0.1.0-beta.1, NeroTech tells you **why** a production line is underperforming instead of

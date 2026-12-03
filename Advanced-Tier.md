@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/advanced-tier/>
+
 # Advanced Tier (Tier 2/3)
 
 NeroTech's late game is **paced by Starsteel**, and coupled to Nerospace only *softly* — through

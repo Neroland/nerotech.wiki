@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerotech/fluids-and-gases/>
+
 # Fluids & Gases
 
 NeroTech's **gas chain** turns water and electricity into two working gases — **hydrogen** and
